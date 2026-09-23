@@ -1,5 +1,7 @@
 import styles from "./Section.module.css";
 import FadeUp from "../FadeUp";
+import ProjectItem from "./ProjectItem";
+import projects from "./projects";
 
 const Section = () => {
   return (
@@ -10,7 +12,9 @@ const Section = () => {
         <span className={styles.chip}>14기</span>
       </FadeUp>
       <FadeUp className={styles.section2}>
-        <span className={styles.description}>올해 채워나갈 공간입니다.</span>
+        {projects.map((project) => (
+          <ProjectItem key={project.id} {...project} />
+        ))}
       </FadeUp>
     </div>
   );
