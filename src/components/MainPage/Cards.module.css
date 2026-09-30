@@ -55,8 +55,6 @@
   font-weight: 400;
   font-size: 18px;
   line-height: 28px;
-  position: absolute;
-  bottom: 28px;
 }
 
 @media (max-width: 768px) {

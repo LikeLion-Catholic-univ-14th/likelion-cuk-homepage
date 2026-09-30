@@ -10,7 +10,7 @@
 
 .section {
   border-bottom: 0.67px solid #f0f0f0;
-  padding: 48px 100px;
+  padding: 48px 200px;
 
   display: flex;
   flex-direction: column;
@@ -108,22 +108,20 @@
   gap: 12px;
 }
 
-@media (max-width: 768px) {
-  .container {
-    padding-left: 48px;
-    padding-right: 48px;
+@media (max-width: 1024px) {
+  .section {
+    padding-left: 60px;
+    padding-right: 60px;
   }
+}
 
+@media (max-width: 768px) {
   .boxContainer {
     grid-template-columns: repeat(1, 1fr);
   }
 
   .box {
     height: 120px;
-  }
-
-  .section {
-    padding: 48px 0;
   }
 
   .korTitle {
@@ -144,5 +142,12 @@
 
   .boxDes {
     font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding-left: 0;
+    padding-right: 0;
   }
 }

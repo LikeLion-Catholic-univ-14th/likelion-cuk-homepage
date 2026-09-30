@@ -3,7 +3,7 @@
 }
 
 .section {
-  padding: 48px 100px;
+  padding: 48px 200px;
 
   display: flex;
   flex-direction: column;
@@ -37,7 +37,7 @@
 }
 
 .imageContainer {
-  margin: 20px 100px;
+  margin: 20px clamp(60px, calc(15.625vw - 100px), 200px);
   border-radius: 40px;
   position: relative;
   overflow: hidden;
@@ -131,11 +131,32 @@
   display: none;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1300px) {
+  .imageContainer {
+    margin: 30px 40px;
+  }
+}
+
+@media (max-width: 1024px) {
   .section {
-    padding: 48px 0;
+    padding-left: 60px;
+    padding-right: 60px;
   }
 
+  .imageContainer {
+    align-self: center;
+    width: calc(100% - 120px);
+    margin: 30px 60px;
+    aspect-ratio: 4 / 3;
+    background-color: #ebebeb;
+  }
+
+  .image {
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 768px) {
   .korTitle {
     font-size: 24px;
   }
@@ -158,7 +179,7 @@
     display: block;
     width: 100%;
     height: 100%;
-    border-radius: 40px;
+    border-radius: 30px;
     object-fit: cover;
     position: absolute;
     top: 0;
@@ -167,8 +188,9 @@
 
   .mobileImageSlider {
     border-radius: 30px;
-    height: 200px;
-    margin: 0 40px;
+    height: clamp(220px, 48vw, 360px);
+    margin: 0 116px;
+    background-color: #ebebeb;
     display: flex;
     align-items: center;
     position: relative;
@@ -176,8 +198,14 @@
   }
 }
 
-@media (max-width: 1300px) {
-  .imageContainer {
-    margin: 30px 40px;
+@media (max-width: 600px) {
+  .section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .mobileImageSlider {
+    margin-left: 56px;
+    margin-right: 56px;
   }
 }
