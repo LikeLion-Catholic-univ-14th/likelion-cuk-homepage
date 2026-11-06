@@ -9,11 +9,14 @@ import commonImg_1 from "../../assets/common_1.jpg";
 import commonImg_2 from "../../assets/common_2.jpg";
 import commonImg_3 from "../../assets/common_3.JPG";
 import commonImg_4 from "../../assets/common_4.jpg";
+import alumniImg_1 from "../../assets/alumni_1.jpg";
+import alumniImg_2 from "../../assets/alumni_2.jpg";
 import { motion, AnimatePresence } from "framer-motion";
 
 const Sections = () => {
   const [trackIndex, setTrackIndex] = useState(0);
   const [commonIndex, setCommonIndex] = useState(0);
+  const [alumniIndex, setAlumniIndex] = useState(0);
   const [mobileIndex, setMobileIndex] = useState(0);
   const trackSessionImages = [img_FE, img_BE, img_Plan, img_Design];
   const commonSessionImages = [
@@ -22,6 +25,7 @@ const Sections = () => {
     commonImg_3,
     commonImg_4,
   ];
+  const alumniImages = [alumniImg_1, alumniImg_2];
   const mobileSliderImages = [
     img_FE,
     img_BE,
@@ -31,12 +35,15 @@ const Sections = () => {
     commonImg_2,
     commonImg_3,
     commonImg_4,
+    alumniImg_1,
+    alumniImg_2,
   ];
 
   useEffect(() => {
     const interval = setInterval(() => {
       setTrackIndex((prev) => (prev + 1) % trackSessionImages.length);
       setCommonIndex((prev) => (prev + 1) % commonSessionImages.length);
+      setAlumniIndex((prev) => (prev + 1) % alumniImages.length);
       setMobileIndex((prev) => (prev + 1) % mobileSliderImages.length);
     }, 4000);
     return () => clearInterval(interval);
@@ -105,7 +112,7 @@ const Sections = () => {
             <motion.img
               key={commonIndex}
               src={commonSessionImages[commonIndex]}
-              alt="Track Session"
+              alt="Common Session"
               className={styles.image}
               initial={{ x: 50, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
@@ -131,7 +138,7 @@ const Sections = () => {
         </FadeUp>
       </div>
 
-      <div className={styles.sectionContainer3}>
+      <div className={styles.sectionContainer}>
         <FadeUp className={styles.section}>
           <span className={styles.num}>03</span>
           <span className={styles.korTitle}>Alumni Networking</span>
@@ -146,9 +153,20 @@ const Sections = () => {
             <li className={styles.list}>진로 및 개발 고민 이야기</li>
           </div>
         </FadeUp>
-        {/* <FadeUp className={styles.imageContainer}>
-          이미지 추가 예정, sectionContainer3도 임시
-        </FadeUp> */}
+        <FadeUp className={styles.imageContainer}>
+          <AnimatePresence mode="wait">
+            <motion.img
+              key={alumniIndex}
+              src={alumniImages[alumniIndex]}
+              alt="Alumni Networking"
+              className={styles.image}
+              initial={{ x: 50, opacity: 0 }}
+              animate={{ x: 0, opacity: 1 }}
+              exit={{ x: -50, opacity: 0 }}
+              transition={{ duration: 0.6 }}
+            />
+          </AnimatePresence>
+        </FadeUp>
       </div>
     </div>
   );

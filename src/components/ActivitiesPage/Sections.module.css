@@ -29,15 +29,10 @@
   gap: 24px;
 }
 
-.sectionContainer3 {
-  display: flex;
-  justify-content: center;
-  padding-left: 56px;
-  padding-right: 56px;
-}
-
 .imageContainer {
   margin: 20px clamp(60px, calc(15.625vw - 100px), 200px);
+  aspect-ratio: 4 / 3;
+  align-self: center;
   border-radius: 40px;
   position: relative;
   overflow: hidden;
@@ -144,15 +139,9 @@
   }
 
   .imageContainer {
-    align-self: center;
     width: calc(100% - 120px);
     margin: 30px 60px;
-    aspect-ratio: 4 / 3;
     background-color: #ebebeb;
-  }
-
-  .image {
-    object-fit: cover;
   }
 }
 
