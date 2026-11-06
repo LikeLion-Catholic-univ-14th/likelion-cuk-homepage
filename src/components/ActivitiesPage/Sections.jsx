@@ -1,14 +1,14 @@
 import styles from "./Sections.module.css";
 import FadeUp from "../FadeUp";
 import { useState, useEffect } from "react";
-import img_FE from "../../assets/tracksession_FE.jpeg";
-import img_BE from "../../assets/tracksession_BE.jpg";
-import img_Design from "../../assets/tracksession_Design.jpg";
-import img_Plan from "../../assets/tracksession_Plan.jpg";
-import commonImg_1 from "../../assets/commonsession_1.jpg";
-import commonImg_2 from "../../assets/commonsession_2.jpg";
-import commonImg_3 from "../../assets/commonsession_3.JPG";
-import commonImg_4 from "../../assets/commonsession_4.jpg";
+import img_FE from "../../assets/track_FE.jpeg";
+import img_BE from "../../assets/track_BE.jpg";
+import img_Design from "../../assets/track_Design.jpg";
+import img_Plan from "../../assets/track_Plan.jpg";
+import commonImg_1 from "../../assets/common_1.jpg";
+import commonImg_2 from "../../assets/common_2.jpg";
+import commonImg_3 from "../../assets/common_3.JPG";
+import commonImg_4 from "../../assets/common_4.jpg";
 import { motion, AnimatePresence } from "framer-motion";
 
 const Sections = () => {
