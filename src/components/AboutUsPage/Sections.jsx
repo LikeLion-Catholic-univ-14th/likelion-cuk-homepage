@@ -24,12 +24,11 @@ const Sections = () => {
         <div className={styles.historyContainer}>
           <span className={styles.year}>2026</span>
           <span className={styles.historyDes}>
-            14기 · 멋사 가대 홈페이지 제작
+            14기 · 중앙 해커톤 장려상 및 SJF 트랙 2위, 중앙 아이디어톤 우수상 수상
           </span>
           <span className={styles.year}>2025</span>
           <span className={styles.historyDes}>
-            13기 · CUK 창업 아이디어 경진대회 최우수상, 컴퓨터정보공학부 학술제
-            대상 수상
+            13기 · CUK 창업 아이디어 경진대회 최우수상, 컴퓨터정보공학부 및 미디어기술콘텐츠학과 학술제 대상 수상
           </span>
           <span className={styles.year}>2024</span>
           <span className={styles.historyDes}>
