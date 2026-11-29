@@ -24,7 +24,7 @@ const Sections = () => {
         <div className={styles.historyContainer}>
           <span className={styles.year}>2026</span>
           <span className={styles.historyDes}>
-            14기 · 중앙 해커톤 장려상 및 SJF 트랙 2위, 중앙 아이디어톤 우수상 수상
+            14기 · 중앙 해커톤 장려상 및 SJF 트랙 2위, 중앙 아이디어톤 우수상 수상, 1호선톤 개최
           </span>
           <span className={styles.year}>2025</span>
           <span className={styles.historyDes}>
@@ -61,7 +61,7 @@ const Sections = () => {
             <span className={styles.num}>2학기</span>
             <span className={styles.boxTitle}>9~12월</span>
             <span className={styles.boxDes}>
-              MT, 연합/기업 해커톤, <br /> 교내 학술제, 수료식
+              MT, 연합 해커톤, <br /> 교내 학술제, 수료식
             </span>
           </div>
         </div>
