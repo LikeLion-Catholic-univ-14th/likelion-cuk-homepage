@@ -11,12 +11,15 @@ import commonImg_3 from "../../assets/common_3.JPG";
 import commonImg_4 from "../../assets/common_4.jpg";
 import alumniImg_1 from "../../assets/alumni_1.jpg";
 import alumniImg_2 from "../../assets/alumni_2.jpg";
+import speakerImg_1 from "../../assets/speaker_1.jpg";
+import speakerImg_2 from "../../assets/speaker_2.jpg";
 import { motion, AnimatePresence } from "framer-motion";
 
 const Sections = () => {
   const [trackIndex, setTrackIndex] = useState(0);
   const [commonIndex, setCommonIndex] = useState(0);
   const [alumniIndex, setAlumniIndex] = useState(0);
+  const [speakerIndex, setSpeakerIndex] = useState(0);
   const [mobileIndex, setMobileIndex] = useState(0);
   const trackSessionImages = [img_FE, img_BE, img_Plan, img_Design];
   const commonSessionImages = [
@@ -26,6 +29,7 @@ const Sections = () => {
     commonImg_4,
   ];
   const alumniImages = [alumniImg_1, alumniImg_2];
+  const speakerImages = [speakerImg_1, speakerImg_2];
   const mobileSliderImages = [
     img_FE,
     img_BE,
@@ -37,6 +41,8 @@ const Sections = () => {
     commonImg_4,
     alumniImg_1,
     alumniImg_2,
+    speakerImg_1,
+    speakerImg_2,
   ];
 
   useEffect(() => {
@@ -44,6 +50,7 @@ const Sections = () => {
       setTrackIndex((prev) => (prev + 1) % trackSessionImages.length);
       setCommonIndex((prev) => (prev + 1) % commonSessionImages.length);
       setAlumniIndex((prev) => (prev + 1) % alumniImages.length);
+      setSpeakerIndex((prev) => (prev + 1) % speakerImages.length);
       setMobileIndex((prev) => (prev + 1) % mobileSliderImages.length);
     }, 4000);
     return () => clearInterval(interval);
@@ -166,6 +173,38 @@ const Sections = () => {
               transition={{ duration: 0.6 }}
             />
           </AnimatePresence>
+        </FadeUp>
+      </div>
+
+      <div className={styles.sectionContainer2}>
+        <FadeUp className={styles.imageContainer}>
+          <AnimatePresence mode="wait">
+            <motion.img
+              key={speakerIndex}
+              src={speakerImages[speakerIndex]}
+              alt="Guest Speaker Session"
+              className={styles.image}
+              initial={{ x: 50, opacity: 0 }}
+              animate={{ x: 0, opacity: 1 }}
+              exit={{ x: -50, opacity: 0 }}
+              transition={{ duration: 0.6 }}
+            />
+          </AnimatePresence>
+        </FadeUp>
+        <FadeUp className={styles.section}>
+          <span className={styles.num}>04</span>
+          <span className={styles.korTitle}>Guest Speaker Sessions</span>
+          <span className={styles.description}>
+            현업에서 활약 중인 연사를 초청해 이야기를 듣는 세션입니다.
+            <br />
+            창업, 취업, 커리어에 대한 생생한 경험을 들으며 앞으로의 방향을
+            고민합니다.
+          </span>
+          <div className={styles.listContainer}>
+            <li className={styles.list}>현직자 및 창업가 초청 강연</li>
+            <li className={styles.list}>취업·커리어 실전 노하우 공유</li>
+            <li className={styles.list}>연사와의 자유로운 Q&A</li>
+          </div>
         </FadeUp>
       </div>
     </div>
